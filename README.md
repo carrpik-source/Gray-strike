@@ -1,2 +1,3 @@
-# Gray-strike
+# Sunstrike
 creator Telgram - @Imolvayscomback
+Sunstrike before Gray-strike
